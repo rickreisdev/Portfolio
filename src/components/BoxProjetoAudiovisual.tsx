@@ -15,6 +15,8 @@ interface BoxProjetoProps {
     isVideoVertical: boolean;
 }
 
+
+
 const BoxProjetoAudiovisual: React.FC<BoxProjetoProps> = ({
     imagem,
     videoUrl,
@@ -26,6 +28,9 @@ const BoxProjetoAudiovisual: React.FC<BoxProjetoProps> = ({
     const { i18n: language } = useTranslation();
     const currentLng = language.language;
     const [modalOpen, setModalOpen] = useState(false);
+
+    const reel26Url = 'https://youtu.be/WdvUa1oewRc?si=bbmpb_5lyyPYavum';
+    const isVideoReel26 = videoUrl === reel26Url;
 
     return (
         <>
@@ -47,7 +52,7 @@ const BoxProjetoAudiovisual: React.FC<BoxProjetoProps> = ({
                                 setModalOpen(true)
                             }
                         />
-                        {videoUrl && (
+                        {videoUrl && !isVideoReel26 && (
                             <span className="play-icon-overlay">
                                 &#9658;
                             </span>
@@ -80,7 +85,7 @@ const BoxProjetoAudiovisual: React.FC<BoxProjetoProps> = ({
                     </div>
                 </div>
             </motion.div>
-            {videoUrl && (
+            {videoUrl && !isVideoReel26 &&(
                 <ModalVideo
                     src={normalizeYoutubeUrl(videoUrl)}
                     alt={`${titulo} thumbnail`}
