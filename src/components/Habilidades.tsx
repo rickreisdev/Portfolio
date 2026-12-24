@@ -72,7 +72,7 @@ const Habilidades = () => {
                 </div>
             )}
 
-            {pathname.startsWith("/dev") && (
+
                 <div className="card">
                     <div className="card-body">
                         <AiFillOpenAI
@@ -89,7 +89,7 @@ const Habilidades = () => {
                         </div>
                     </div>
                 </div>
-            )}
+            
 
             {pathname.startsWith("/audiovisual") && (
                 <div className="card">

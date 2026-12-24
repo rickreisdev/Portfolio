@@ -11,13 +11,7 @@ import {
     FaNodeJs,
     FaPhp,
 } from "react-icons/fa";
-import {
-    SiMysql,
-    SiAzuredevops,
-    SiOracle,
-    SiMicrosoftsqlserver,
-    SiKdenlive,
-} from "react-icons/si";
+import { SiMysql, SiKdenlive } from "react-icons/si";
 import { RiNextjsFill } from "react-icons/ri";
 import { BiLogoPostgresql } from "react-icons/bi";
 import { TbHttpGet } from "react-icons/tb";
@@ -26,7 +20,11 @@ import photoshop from "../assets/SVGs/photoshop.svg";
 import c4d from "../assets/SVGs/C4D.svg";
 import figma from "../assets/SVGs/Figma.svg";
 import capcut from "../assets/imagens/Capcut-icon.png";
-import afterEffects from "../assets/imagens/after-effects.png"
+import afterEffects from "../assets/imagens/after-effects.png";
+import { BsClaude } from "react-icons/bs";
+import { VscAzureDevops } from "react-icons/vsc";
+import { GrOracle } from "react-icons/gr";
+import { DiMsqlServer } from "react-icons/di";
 
 const Tecnologias = () => {
     const location = useLocation();
@@ -117,21 +115,21 @@ const Tecnologias = () => {
                     <HabilidadeCard
                         id="Oracle"
                         className="btn2b"
-                        Icon={SiOracle}
+                        Icon={GrOracle}
                         nome="Oracle DB"
                     />
 
                     <HabilidadeCard
                         id="SQL Server"
                         className="btn2b"
-                        Icon={SiMicrosoftsqlserver}
+                        Icon={DiMsqlServer}
                         nome="SQL Server"
                     />
 
                     <HabilidadeCard
                         id="Azure DevOps"
                         className="btn2b"
-                        Icon={SiAzuredevops}
+                        Icon={VscAzureDevops}
                         nome="Azure DevOps"
                     />
 
@@ -188,6 +186,14 @@ const Tecnologias = () => {
                         className="btn2"
                         iconUrl={figma}
                         nome="Figma"
+                    />
+
+                    <HabilidadeCard
+                        id="Claude"
+                        className="btn2"
+                        Icon={BsClaude}
+                        nome="Claude"
+                        title="Claude"
                     />
 
                     <HabilidadeCard

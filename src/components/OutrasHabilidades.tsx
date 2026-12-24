@@ -2,7 +2,7 @@ import { useTranslation } from "react-i18next";
 import { useLocation } from "react-router-dom";
 
 import { FaPaintBrush, FaPlayCircle  } from "react-icons/fa";
-import { LuLayout } from "react-icons/lu";
+import { LuLayoutDashboard } from "react-icons/lu";
 import { LiaPhotoVideoSolid } from "react-icons/lia";
 import { SiTaichigraphics } from "react-icons/si";
 
@@ -47,7 +47,7 @@ const OutrasHabilidades = () => {
             {pathname.startsWith("/dev") && (
                 <div className="card">
                     <div className="card-body">
-                        <LuLayout
+                        <LuLayoutDashboard
                             className="card-icon"
                             id="ux-icon"
                         />
