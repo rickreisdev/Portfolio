@@ -18,12 +18,14 @@ import grupoNicnet from "../../assets/imagens/grupoNicnet.jpg";
 import rib170 from "../../assets/imagens/ribeirao170.jpg";
 import vdnreel from "../../assets/imagens/vdn.jpg";
 import cabonnetlogo from "../../assets/imagens/cabonnet.jpg";
+import showreel2026 from "../../assets/imagens/reel2026.png";
 
 type ProjectFilter =
     | "all"
     | "motionGraphics"
     | "videoEditing"
-    | "threeDAnimation";
+    | "threeDAnimation"
+    | "reel";
 
 interface ProjectData {
     imagem: string;
@@ -61,6 +63,10 @@ const ProjetosAudiovisual = () => {
             {
                 key: "threeDAnimation",
                 label: t("projects.tags.threeDAnimation"),
+            },
+            {
+                key: "reel",
+                label: "Reel",
             },
         ],
         [t],
@@ -178,6 +184,29 @@ const ProjetosAudiovisual = () => {
                     "Adobe After Effects",
                 isVideoVertical: false,
                 filtros: ["videoEditing", "motionGraphics"],
+            },
+            {
+                imagem: showreel,
+                videoUrl:
+                    "https://www.youtube.com/watch?v=1ihE3BB1YWg",
+                titulo: t("projects.rickReisReel.title"),
+                descricao: t(
+                    "projects.rickReisReel.description",
+                ),
+                tecnologias:
+                    "Showreel" +
+                    " - " +
+                    t("projects.tags.videoEditing") +
+                    " - " +
+                    t("projects.tags.animation") +
+                    " - " +
+                    t("projects.tags.threeDAnimation") +
+                    " - " +
+                    t("projects.tags.motionGraphics") +
+                    " - " +
+                    "Adobe Premiere",
+                isVideoVertical: false,
+                filtros: ["videoEditing", "motionGraphics", "reel"],
             },
             {
                 imagem: rio,
@@ -325,13 +354,13 @@ const ProjetosAudiovisual = () => {
 
             <div className="destaque-projetos">
                 <BoxProjetoAudiovisual
-                    imagem={showreel}
-                    videoUrl="https://www.youtube.com/watch?v=1ihE3BB1YWg"
+                    imagem={showreel2026}
+                    videoUrl="https://youtu.be/WdvUa1oewRc?si=bbmpb_5lyyPYavum"
                     titulo={t(
-                        "projects.rickReisReel.title",
+                        "projects.rickReisReel26.title",
                     )}
                     descricao={t(
-                        "projects.rickReisReel.description",
+                        "projects.rickReisReel26.description",
                     )}
                     tecnologias={
                         "Showreel" +
@@ -340,9 +369,12 @@ const ProjetosAudiovisual = () => {
                         " - " +
                         t("projects.tags.animation") +
                         " - " +
-                        t("projects.tags.intro") +
+                        t("projects.tags.threeDAnimation") +
                         " - " +
-                        "Adobe Premiere"
+                        t("projects.tags.motionGraphics") +
+                        " - " +
+                        "Adobe Premiere" +
+                        "Adobe After Effects"
                     }
                     isVideoVertical={false}
                 />
