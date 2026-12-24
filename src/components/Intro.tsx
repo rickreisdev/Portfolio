@@ -38,8 +38,7 @@ const TypingIntro: React.FC<TypingIntroProps> = ({ typingText: fullText, content
         <LogoCachos />
         <div className="name-container">
           <h1>
-            Rick{" "}
-            <span className="highlight">Reis</span>
+            Rick<span className="highlight">Reis</span>
           </h1>
           <div className="animated-underline"></div>
         </div>

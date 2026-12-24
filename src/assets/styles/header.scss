@@ -39,15 +39,52 @@
         position: fixed;
 
         .portfolio-logo {
-            height: 6rem;
-            display: flex;
-            align-items: center;
-            justify-content: center;
+            position: relative;
+            display: block;
+            width: 16rem;
+            height: 8rem;
             margin-right: 1rem;
             cursor: pointer;
 
+            .portfolio-logo-static,
+            .portfolio-logo-animation {
+                position: absolute;
+                inset: 0;
+                width: 100%;
+                height: 100%;
+            }
+
+            .portfolio-logo-static {
+                object-fit: contain;
+            }
+
+            .portfolio-logo-animation {
+                visibility: hidden;
+            }
+
+            &.is-ready {
+                .portfolio-logo-static {
+                    visibility: hidden;
+                }
+
+                .portfolio-logo-animation {
+                    visibility: visible;
+                }
+            }
+
+            &.is-animating {
+                .portfolio-logo-static {
+                    visibility: hidden;
+                }
+
+                .portfolio-logo-animation {
+                    visibility: visible;
+                }
+            }
+
             @media (max-width: 710px) {
-                height: 4rem;
+                width: 11rem;
+                height: 6rem;
             }
         }
 
