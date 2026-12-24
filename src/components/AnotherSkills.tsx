@@ -1,5 +1,5 @@
 import { FaPaintBrush } from "react-icons/fa";
-import { LuLayout } from "react-icons/lu";
+import { LuLayoutDashboard } from "react-icons/lu";
 import { DiScrum } from "react-icons/di";
 
 const AnotherSkills = () => {
@@ -17,7 +17,7 @@ const AnotherSkills = () => {
 
             <div className="card">
                 <div className="card-body">
-                    <LuLayout className="card-icon" />
+                    <LuLayoutDashboard className="card-icon" />
 
                     <div className="card-titulo">
                         <h3>UI/UX Skills</h3>
