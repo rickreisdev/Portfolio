@@ -29,9 +29,6 @@ const BoxProjetoAudiovisual: React.FC<BoxProjetoProps> = ({
     const currentLng = language.language;
     const [modalOpen, setModalOpen] = useState(false);
 
-    const reel26Url = 'https://youtu.be/WdvUa1oewRc?si=bbmpb_5lyyPYavum';
-    const isVideoReel26 = videoUrl === reel26Url;
-
     return (
         <>
             <motion.div
@@ -52,7 +49,7 @@ const BoxProjetoAudiovisual: React.FC<BoxProjetoProps> = ({
                                 setModalOpen(true)
                             }
                         />
-                        {videoUrl && !isVideoReel26 && (
+                        {videoUrl && (
                             <span className="play-icon-overlay">
                                 &#9658;
                             </span>
@@ -85,7 +82,7 @@ const BoxProjetoAudiovisual: React.FC<BoxProjetoProps> = ({
                     </div>
                 </div>
             </motion.div>
-            {videoUrl && !isVideoReel26 &&(
+            {videoUrl &&(
                 <ModalVideo
                     src={normalizeYoutubeUrl(videoUrl)}
                     alt={`${titulo} thumbnail`}
