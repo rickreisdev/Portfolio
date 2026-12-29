@@ -355,7 +355,7 @@ const ProjetosAudiovisual = () => {
             <div className="destaque-projetos">
                 <BoxProjetoAudiovisual
                     imagem={showreel2026}
-                    videoUrl="https://youtu.be/WdvUa1oewRc?si=bbmpb_5lyyPYavum"
+                    videoUrl="https://www.youtube.com/watch?v=WdvUa1oewRc"
                     titulo={t(
                         "projects.rickReisReel26.title",
                     )}
